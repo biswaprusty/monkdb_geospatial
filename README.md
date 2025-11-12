@@ -106,6 +106,17 @@ FROM emergency_services
 ORDER BY distance
 LIMIT 1;
 ```
+## 📸 Screenshots
+
+### ✅ Database Connection Successful
+![Database Connection Successful](images/MonkDB_Connection.png)
+
+### 📊 Emergency Services Table
+![Table Data](images/Table_View_Connection.png)
+
+### Overall Flow
+![Connection](UnixSocketConnection.png)
+
 
 ---
 ## ❤️ Credits
