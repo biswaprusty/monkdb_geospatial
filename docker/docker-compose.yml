@@ -1,0 +1,8 @@
+version: "3.9"
+services:
+  monkdb:
+    image: dev150900/docker-dev-monk:v1
+    container_name: monkdb
+    ports:
+      - "4200:4200"
+    restart: always

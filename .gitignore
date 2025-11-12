@@ -1,0 +1,25 @@
+# Python virtual environment
+env/
+venv/
+.venv/
+
+# Byte-compiled / cache files
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+
+# macOS & system files
+.DS_Store
+
+# VSCode and IDE settings
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Local database dumps
+*.sql
+*.db
