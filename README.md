@@ -115,7 +115,7 @@ LIMIT 1;
 ![Table Data](images/Table_View_Connection.png)
 
 ### Overall Flow
-![Connection](UnixSocketConnection.png)
+![Connection](images/UnixSocketConnection.png)
 
 
 ---
