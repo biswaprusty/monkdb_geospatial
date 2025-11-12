@@ -109,6 +109,5 @@ LIMIT 1;
 
 ---
 ## ❤️ Credits
-Developed by **Biswa Prusty**  
-Guided by ChatGPT (OpenAI GPT-5)  
+Developed by **Biswa Prusty**   
 Technologies: *Python · PostgreSQL · PostGIS · Docker · Linux*
